@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/camzcodes/camzcodes/main/assets/anime-banner.gif" width="100%" alt="Animated neon pink and purple anime banner" />
+
+</div>
+
+<div align="center">
+
 <h1>✦ CAMZCODES ✦</h1>
 
 
