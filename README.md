@@ -49,6 +49,8 @@ I'm a developer and graphic designer who enjoys building for the web, experiment
 
 ![Contribution snake](https://raw.githubusercontent.com/camzcodes/camzcodes/output/github-contribution-grid-snake-dark.svg)
 
+<img src="https://raw.githubusercontent.com/camzcodes/camzcodes/main/assets/pink-pixel-accents.svg" width="100%" alt="Twenty decorative neon pink and purple pixel squares" />
+
 [Open the contribution snake workflow](https://github.com/camzcodes/camzcodes/actions/workflows/snake.yml)
 
 </div>
