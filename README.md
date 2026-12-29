@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/camzcodes/camzcodes/main/assets/anime-banner.gif" width="100%" alt="Animated neon pink and purple anime artwork" />
+<h1>✦ CAMZCODES ✦</h1>
 
-# CAMZCODES
 
 **FULL STACK DEVELOPER · GRAPHIC DESIGNER**
 
@@ -31,15 +30,21 @@ I'm a developer and graphic designer who enjoys building for the web, experiment
 ## ✦ GITHUB STATS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=camzcodes&show_icons=true&hide_border=true&bg_color=0d0b12&title_color=ff4fd8&text_color=e9d5ff&icon_color=a855f7" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=camzcodes&layout=compact&hide_border=true&bg_color=0d0b12&title_color=ff4fd8&text_color=e9d5ff" alt="Most used languages" />
+
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcamzcodes&query=%24.public_repos&label=public%20repositories&color=9b5de5&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/camzcodes?label=followers&color=ff4fd8&style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/camzcodes?affiliations=OWNER&label=stars&color=a855f7&style=for-the-badge)
+
 </div>
 
 ## ✦ CONTRIBUTIONS
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=camzcodes&bg_color=0d0b12&color=e9d5ff&line=ff4fd8&point=a855f7&area=true&hide_border=true" alt="Contribution activity graph" />
-  <img width="100%" src="https://raw.githubusercontent.com/camzcodes/camzcodes/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+
+![Contribution snake](https://raw.githubusercontent.com/camzcodes/camzcodes/output/github-contribution-grid-snake-dark.svg)
+
+[Open the contribution snake workflow](https://github.com/camzcodes/camzcodes/actions/workflows/snake.yml)
+
 </div>
 
 ## ✦ FEATURED WORK
